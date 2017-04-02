@@ -1,0 +1,16 @@
+You will need a fast computer with plenty of RAM and disk space. This
+pipeline is very CPU and IO intensive, and will require plenty of
+system memory and space for output.
+
+We recommend a machine with at least 8 modern CPUs and at least 32GB RAM.
+
+The following programs are required for the VNTRseek pipeline to run,
+with the minimum version shown:
+
+- MySQL client 5.0.95 or higher 
+- Perl 5.8.8 or higher
+
+A MySQL server is required, but can be hosted on a remote machine.
+
+The Perl **`DBI`** and **`DBD::mysql`** modules are required for interacting
+with a MySQL server.
