@@ -1,6 +1,8 @@
 VNTRseek expects that your input read files be gzip (.gz) or .tar.gz archives, with the sequence format at the start of the name, followed by an underscore ('_'). For example, FASTA sequences should be named `fasta_filename.gz`, and similarly for FASTQ files.
 
-If you do not wish to rename your files, or have a large number of them to rename, you can take advantage of symbolic links on UNIX systems. The following example script can be run from a separate directory and when given the path to your input files, create links to them in the current directory in the naming scheme VNTRseek prefers:
+If you do not wish to rename your files, or have a large number of them to rename, you can take advantage of symbolic links on UNIX systems.
+
+The following example script can be run from a separate directory and given the path to your input files. It will then create links to them in the working directory in the naming scheme VNTRseek prefers:
 
 ```bash
 #!/bin/bash
