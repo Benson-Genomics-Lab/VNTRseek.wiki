@@ -14,3 +14,12 @@ A MySQL server is required, but can be hosted on a remote machine.
 
 The Perl **`DBI`** and **`DBD::mysql`** modules are required for interacting
 with a MySQL server.
+
+# MySQL required settings
+
+IMPORTANT: For correct execution, please add these lines to the `[mysqld]` section of you server's my.cnf file and restart the mysql process:
+
+```
+innodb_buffer_pool_size=1G
+innodb_additional_mem_pool_size=20M
+```
