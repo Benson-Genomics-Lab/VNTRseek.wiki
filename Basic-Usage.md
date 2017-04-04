@@ -24,7 +24,7 @@ vntrseek 0 --dbsuffix genome_sample_one --fasta_dir /path/to/fasta_or_fastq/file
 
 Note that none of the `reference` options use a full path. This is because VNTRseek expects these files to be found in the *same directory* that VNTRseek is installed in. This command also assumes that the machine has at least 8 processors available.
 
-While there is an option to set the MySQL user password, for security we do not recommend using it. Instead, edit the configuration file created after issuing the initialization command, and look for (or add) the option `PASS`. 
+While there is an option to set the MySQL user password, for security we do not recommend using it. Instead, edit the configuration file created after issuing the initialization command, and look for (or add) the option `PASS` and set it there. The configuration file is, by default, only readable by the owner. 
 
 # VNTRseek configuration file
 
