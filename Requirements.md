@@ -17,7 +17,7 @@ with a MySQL server.
 
 # MySQL required settings
 
-IMPORTANT: For correct execution, please add these lines to the `[mysqld]` section of you server's my.cnf file and restart the mysql process:
+IMPORTANT: For correct execution, please add these lines to the `[mysqld]` section of your server's my.cnf file and restart the mysql process:
 
 ```
 innodb_buffer_pool_size=1G
