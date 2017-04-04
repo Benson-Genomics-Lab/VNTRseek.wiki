@@ -14,12 +14,12 @@ Do **not** use '.' or '-' in `dbsuffix`. Use only characters [allowed in MySQL i
 
 # Initializing a run
 
-For a new run, the command above will not be sufficient. VNTRseek needs to know at minimum: what you will name your run (`dbsuffix`), where the read files are stored (`fasta_dir`), where the output will do (`output_root`), how many processes it can run at once (`nprocesses`), a temporary directory it can use (`tmpdir`), the directory to which it should write files to be viewed by vntrview (`html_dir`), and the names of the input reference set profiles and sequences (`reference_file` and `reference_seq`). If you have already created a set of indistinguishables, use the `reference_indist` option to give the name of this file, otherwise set `reference_indist_produce` to be 1. If your MySQL server is hosted on a machine other than the one you are running the pipeline on, set `host`. Also set the database user that VNTRseek will log onto MySQL as.
+For a new run, the command above will not be sufficient. VNTRseek needs to know at minimum: what you will name your run (`dbsuffix`), where the read files are stored (`fasta_dir`), where the output will go (`output_root`), how many processes it can run at once (`nprocesses`), a temporary directory it can use (`tmpdir`), the directory to which it should write files to be viewed by vntrview (`html_dir`), and the names of the input reference set profiles and sequences (`reference_file` and `reference_seq`). If you have already created a set of indistinguishables, use the `reference_indist` option to give the name of this file, otherwise set `reference_indist_produce` to be 1. If your MySQL server is hosted on a machine other than the one you are running the pipeline on, set `host`. Also set the database user that VNTRseek will log onto MySQL as (`user`).
 
 Here is an example of how someone might initialize a VNTRseek run (we recommend executing only step 0 for a new run):
 
 ```
-vntrseek 0 --dbsuffix genome_sample_one --fasta_dir /path/to/fasta_or_fastq/files --output_root /path/to/output --nprocesses 8 --tmpdir /tmp --html_dir /path/to/output/html_out --reference_file refset.leb36 --reference_seq refset.seq --reference_indist refset.indist 
+vntrseek 0 --dbsuffix genome_sample_one --fasta_dir /path/to/fasta_or_fastq/files --output_root /path/to/output --nprocesses 8 --tmpdir /tmp --html_dir /path/to/output/html_out --reference_file refset.leb36 --reference_seq refset.seq --reference_indist refset.indist --host other.host.edu --user vntruser
 ```
 
 Note that none of the `reference` options use a full path. This is because VNTRseek expects these files to be found in the *same directory* that VNTRseek is installed in. This command also assumes that the machine has at least 8 processors available.
