@@ -67,7 +67,7 @@ cmake -DCMAKE_INSTALL_PREFIX=${HOME} ..
 
 To complete the installation, **copy three hg19 prepared reference 
 files into the installation folder** from the **.data.tar.gz** file
-(see [downloads page](http://orca.bu.edu/vntrseek/downloads.php)). To use another genome you
+(see [downloads page](http://orca.bu.edu/vntrseek/download.php)). To use another genome you
 will need to prepare data files using TRDB
 (https://tandem.bu.edu/cgi-bin/trdb/trdb.exe). Also set the MySQL
 credentials in the global `vs.cnf` file (optionally they can be set
