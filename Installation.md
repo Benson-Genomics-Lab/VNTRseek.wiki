@@ -87,12 +87,3 @@ In environments where one central installation is used by a team,
 we suggest that the users are all assigned to the same group. Then,
 read permissions can be given to the global `vs.cnf` file to members
 of that group.
-
-**IMPORTANT:** for correct execution, please add these lines to the
-**`[mysqld]`** section of the **`my.cnf`** file and restart the mysql
-process:
-
-```
-innodb_buffer_pool_size=1G
-innodb_additional_mem_pool_size=20M
-```
