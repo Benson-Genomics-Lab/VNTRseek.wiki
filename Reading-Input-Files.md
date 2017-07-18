@@ -1,10 +1,7 @@
-The content on this page is meant for people interested in developing VNTRseek, either external users or users in our lab. Content here may change as we make changes to the underlying code in VNTRseek.
+> The content on this page is meant for people interested in developing VNTRseek, either external users or users in our lab. Content here may change as we make changes to the underlying code in VNTRseek.
+> This page should serve as a reference for guiding design decisions and for listing assumptions made by the various parts of the pipeline.
 
-This page should serve as a reference for guiding design decisions and for listing assumptions made by the various parts of the pipeline.
-
-# Reading input files
-
-All functions responsible for reading input files are found in lib/ProcInputReads.pm.
+All functions responsible for reading input files are found in `lib/ProcInputReads.pm`.
 
 VNTRseek 1.09 adds support for BAM files, but it can also read FASTA and FASTQ files. Currently this is done by splitting up the job of reading sequences from the processing of those sequences.
 
