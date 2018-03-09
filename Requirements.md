@@ -15,6 +15,7 @@ with the minimum version shown:
 
 - MySQL client 5.0.95 or higher (MariaDB also works)
 - Perl 5.8.8 or higher
+- [seqtk](https://github.com/lh3/seqtk) (VNTRseek 1.09 and higher)
 
 A MySQL server is required, but can be hosted on a remote machine.
 
