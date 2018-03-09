@@ -83,7 +83,9 @@ If you installed to a **non-standard location**, you may need to add
 prefix was **`/opt`**, you will need to have **`/opt/bin`** in your
 **`PATH`**).
 
-In environments where one central installation is used by a team,
-we suggest that the users are all assigned to the same group. Then,
-read permissions can be given to the global `vs.cnf` file to members
-of that group.
+We do not recommend running VNTRseek as root. Therefore, if VNTRseek
+was installed using root privileges, or you are running it in an
+environment where one central installation is used by a team,
+we suggest that users of the pipeline are all assigned to the same group.
+Then, change the group ownership of the global `vs.cnf` file to that
+group and turn on group read permissions.
