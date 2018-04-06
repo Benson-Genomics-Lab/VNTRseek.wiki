@@ -74,7 +74,7 @@ We use ">" as a record separator to simplify reading the output from seqtk, but 
 
 Finally, the header (with the ">" character added back in) and the sequence are returned to the caller, `fork_trf`. `fork_trf` will pass on the header and sequence, along with other arguments, to `pipe_to_trf`.
 
-For our current BAM file implementation, things are a bit different. Instead of using the `$filelist` array reference that was passed in, we use `samtools index` to retrieve a list of the chromosomes in the file, and build a list out of that. The `$files_processed` variable is still used as an index, only it indexes the list from `samtools`. The BAM reader also modifies the `$files_to_process` reference so that the caller knows how many instances of `fork_trf` it can run before stopping.
+For our current BAM file implementation, things are a bit different. Instead of using the `$filelist` array reference that was passed in, we use `samtools index` to retrieve a list of the chromosomes in the file, and build a list out of that. This is done in advance of the actual forking, but after the directory has been scanned so that we know the format to expect is BAM, and to replace the `$filelist` array with a list of regions in the BAM file rather than actual files. The `$files_processed` variable is still used as an index, only it indexes the list from `samtools`.
 
 ## Passing to TRF
 
