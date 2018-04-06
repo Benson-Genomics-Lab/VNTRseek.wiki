@@ -11,8 +11,10 @@ The current release is version 1.08. Version 1.09 is being developed and adds th
 - TRF updated to 4.09
 - Most compression formats are now accepted (.gz, .tar.gz/.tgz, .bz2, .tar.bz2/.tbz2, .xz, .tar.xz/.txz) for FASTA/FASTQ files
 - FASTA/FASTQ files are read using [seqtk](https://github.com/lh3/seqtk)
-- BAM file support
+- BAM file support (requires [samtools](http://www.htslib.org/download/))
 - A script to determine indistinguishable TRs in your reference set
+
+A subsequent version will include all the above and drop the dependency on MySQL in favor of SQLite, a lightweight, embedded database system.
 
 ### Important
 
