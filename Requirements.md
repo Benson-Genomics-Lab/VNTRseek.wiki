@@ -2,16 +2,14 @@ You will need a fast computer with plenty of RAM and disk space. This
 pipeline is very CPU and IO intensive, and will require plenty of
 system memory and space for output.
 
-We recommend a machine with at least 8 modern CPUs and at least 32GB RAM.
+We recommend a modern machine with at least 8 CPU cores and at least 32GB RAM.
 
 The following libraries/headers should be installed on your system to build VNTRseek:
 
 - zlib 
-- Perl DBI and DBD::mysql
-- MySQL/MariaDB client libraries
-
-You also need to have a compiler installed, such as GCC or clang. GCC minimum
-version is 4.1.2.
+- Perl `DBI` and `DBD::mysql` (required for interacting with a MySQL server)
+- MySQL/MariaDB client libraries (required for interacting with a MySQL server)
+- A C compiler, either GCC (minimum version 4.1.2) or a compatible version of clang.
 
 The following programs are required for the VNTRseek pipeline to run,
 with the minimum version shown:
@@ -47,12 +45,11 @@ Note: Arch Linux only uses MariaDB, unless the AUR is enabled.
 sudo pacman -Sy cmake gcc zlib perl-dbi perl-dbd-mysql libmariadbclient
 ```
 
-A MySQL server is required, but can be hosted on a remote machine.
+**A MySQL server is required**, but can be hosted on a remote machine.
 
-The Perl **`DBI`** and **`DBD::mysql`** modules are required for interacting
-with a MySQL server.
+# Samtools
 
-samtools is generally available under the package name `samtools` in all of the above distributions. Be aware, however, that the version of samtools in Ubuntu/Debian or CentOS, etc may be quite old. It is recommended that you download the latest version, either from a supported repository or from [the official website](http://www.htslib.org/download/). In Arch Linux, reasonably up-to-date versions of samtools are available in the AUR.
+`samtools` is generally available under the package name `samtools` in all of the above distributions. Be aware, however, that the version of samtools in Ubuntu/Debian or CentOS, etc may be quite old. It is recommended that you download the latest version, either from a supported repository or from [the official website](http://www.htslib.org/download/). In Arch Linux, reasonably up-to-date versions of samtools are available in the AUR.
 
 # MySQL required settings
 
