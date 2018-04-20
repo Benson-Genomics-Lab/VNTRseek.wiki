@@ -10,13 +10,17 @@ The following libraries/headers should be installed on your system to build VNTR
 - Perl DBI and DBD::mysql
 - MySQL/MariaDB client libraries
 
+You also need to have a compiler installed, such as GCC or clang. GCC minimum
+version is 4.1.2.
+
 The following programs are required for the VNTRseek pipeline to run,
 with the minimum version shown:
 
 - MySQL client 5.0.95 or higher (MariaDB also works)
 - Perl 5.8.8 or higher
 
-To install all requirements at once, copy the correct command for your system:
+To install all requirements at once (assuming you are using gcc), copy the correct
+command for your system:
 
 ### Ubuntu/Debian
 
