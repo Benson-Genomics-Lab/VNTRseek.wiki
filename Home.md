@@ -6,15 +6,13 @@ Currently, input reads in FASTA and FASTQ format are supported. Files must be co
 
 VNTRseek is also capable of running on clusters, though only the Grid Engine queuing system has been tested. Support for other platforms as pull requests is welcome.
 
-The current release is version 1.08. Version 1.09 is being developed and adds the following:
+The current release is version 1.09.2. Version 1.10 is being developed and adds the following:
 
-- TRF updated to 4.09
-- Most compression formats are now accepted (.gz, .tar.gz/.tgz, .bz2, .tar.bz2/.tbz2, .xz, .tar.xz/.txz) for FASTA/FASTQ files
-- FASTA/FASTQ files are read using [seqtk](https://github.com/lh3/seqtk)
-- BAM file support (requires [samtools](http://www.htslib.org/download/))
-- A script to determine indistinguishable TRs in your reference set
+- Drops MySQL dependency in favor of SQLite
+- Adds a script to convert your MySQL databases to SQLite
+- And more!
 
-A subsequent version will include all the above and drop the dependency on MySQL in favor of SQLite, a lightweight, embedded database system.
+Please browse the rest of the documentation, in particular the [Requirements](../Requirements) section which details the software needed to build and install VNTRseek.
 
 ### Important
 
