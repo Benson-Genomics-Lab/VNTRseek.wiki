@@ -6,16 +6,41 @@ We recommend a machine with at least 8 modern CPUs and at least 32GB RAM.
 
 The following libraries/headers should be installed on your system to build VNTRseek:
 
-- zlib (`zlib1g-dev` on Ubuntu, `zlib` on Arch Linux, `zlib-devel` on Fedora/CentOS)
-- Perl DBI and DBD::mysql (`libdbi-perl` and `libdbd-mysql-perl` on Ubuntu, `perl-dbi` and `perl-dbd-mysql` on Arch Linux, `perl-DBI` and `perl-DBD-MySQL` on Fedora/CentOS)
-- MySQL/MariaDB client libraries (`libmysqlclient-dev` or `libmariadbclient-dev` on Ubuntu, `libmariadbclient` on Arch Linux, `mysql-devel` or `mariadb-devel` on Fedora/CentOS)
+- zlib 
+- Perl DBI and DBD::mysql
+- MySQL/MariaDB client libraries
 
 The following programs are required for the VNTRseek pipeline to run,
 with the minimum version shown:
 
 - MySQL client 5.0.95 or higher (MariaDB also works)
 - Perl 5.8.8 or higher
-- [seqtk](https://github.com/lh3/seqtk) (VNTRseek 1.09 and higher)
+
+To install all requirements at once, copy the correct command for your system:
+
+### Ubuntu/Debian
+
+Note: Replace `libmysqlclient-dev` with `libmariadbclient-dev` if using MariaDB.
+
+```
+sudo apt install cmake build-essential zlib1g-dev libdbi-perl libdbd-mysql-perl libmysqlclient-dev
+```
+
+### CentOS/Red Hat/Fedora
+
+Note: Replace with `mysql-devel` with `mariadb-devel` if using MariaDB.
+
+```
+sudo yum install cmake gcc perl-DBI perl-DBD-MySQL mysql-devel
+```
+
+### Arch Linux (and derivatives)
+
+Note: Arch Linux only uses MariaDB, unless the AUR is enabled.
+
+```
+pacman -Sy cmake gcc zlib perl-dbi perl-dbd-mysql libmariadbclient
+```
 
 A MySQL server is required, but can be hosted on a remote machine.
 
