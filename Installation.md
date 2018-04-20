@@ -1,43 +1,24 @@
 To install the VNTRseek pipeline, download either the binary gzipped
-file from our [download page](http://orca.bu.edu/vntrseek/download.php), or download and compile the source
+file from our [download page](http://orca.bu.edu/vntrseek/download.php) or download and compile the source
 archive by following the directions below.
 
 **Note:** TRF is also required, but is downloaded during installation.
 If for some reason the download fails, you can download it manually
-from [the TRF homepage](http://tandem.bu.edu/trf/trf407b.linux.download.html)
-and save it as **`trf407b-ngs.linux.exe`** in the build directory (see
+from [the TRF homepage](http://tandem.bu.edu/trf/trf409.linux.download.html)
+and save it as **`trf409-ngs.linux.exe`** in the build directory (see
 below).
 
-Installation requires [CMake](http://www.cmake.org/)
-(http://www.cmake.org/), at least version 2.8
+Installation requirements can be found under [Requirements](../Requirements).
 
-On Ubuntu, this can be installed using:
+# Building from source
+Download the source archive from the GitHub [releases tab](../../releases) or clone
+the repository using:
 
-```
-sudo apt-get install cmake
-```
-
-On Red Hat 6/CentOS 6, run (as root):
-
-```
-yum install cmake28
+```bash
+git clone https://github.com/yzhernand/VNTRseek.git
 ```
 
-On Fedora (13 and up), run (as root):
-
-```
-yum install cmake
-```
-
-On Arch linux, run:
-
-```
-pacman -Sy cmake
-```
-
-Additionally you will need GCC version 4.1.2 or higher.
-
-To install:
+Then build (see below for more options):
 
 ```bash
 tar xzvf vntrseekN.NN.tar.gz
@@ -65,27 +46,35 @@ For example, to install to your home directory, **`${HOME}/vntrseekN.NN`**, use:
 cmake -DCMAKE_INSTALL_PREFIX=${HOME} ..
 ```
 
+You can change your default compiler using `-DCMAKE_C_COMPILER=yourcompiler`.
+For example, to use clang:
+
+```
+cmake -DCMAKE_C_COMPILER=clang ..
+```
+
+# Reference files
+
 To complete the installation, **copy three hg19 prepared reference 
 files into the installation folder** from the **.data.tar.gz** file
-(see [downloads page](http://orca.bu.edu/vntrseek/download.php)). To use another genome you
-will need to prepare data files using TRDB
+(see [downloads page](http://orca.bu.edu/vntrseek/download.php)).
+
+To use another genome you will need to prepare data files using TRDB
 (https://tandem.bu.edu/cgi-bin/trdb/trdb.exe). Also set the MySQL
 credentials in the global `vs.cnf` file (optionally they can be set
-using command line options). CREATE DATABASE priviliges must be
+using command line options). CREATE DATABASE privileges must be
 granted.
-
-**If you installed this pipeline as root, and are creating an INDIST
-file** you may need to run it as root unless you give your user
-permission to write to the installation directory.
 
 If you installed to a **non-standard location**, you may need to add
 **`/path/to/prefix/bin`** to your **`PATH`** variable (eg, if your
 prefix was **`/opt`**, you will need to have **`/opt/bin`** in your
 **`PATH`**).
 
+# Post install configuration
+
 We do not recommend running VNTRseek as root. Therefore, if VNTRseek
 was installed using root privileges, or you are running it in an
 environment where one central installation is used by a team,
 we suggest that users of the pipeline are all assigned to the same group.
-Then, change the group ownership of the global `vs.cnf` file to that
-group and turn on group read permissions.
+Then, change the group ownership of the install directory, and all
+files/directories within, to that group.
