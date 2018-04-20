@@ -39,7 +39,7 @@ sudo yum install cmake gcc perl-DBI perl-DBD-MySQL mysql-devel
 Note: Arch Linux only uses MariaDB, unless the AUR is enabled.
 
 ```
-pacman -Sy cmake gcc zlib perl-dbi perl-dbd-mysql libmariadbclient
+sudo pacman -Sy cmake gcc zlib perl-dbi perl-dbd-mysql libmariadbclient
 ```
 
 A MySQL server is required, but can be hosted on a remote machine.
