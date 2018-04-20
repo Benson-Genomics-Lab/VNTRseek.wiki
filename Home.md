@@ -12,7 +12,7 @@ The current release is version 1.09.2. Version 1.10 is being developed and adds 
 - Adds a script to convert your MySQL databases to SQLite
 - And more!
 
-Please browse the rest of the documentation, in particular the [Requirements](../Requirements) section which details the software needed to build and install VNTRseek.
+Please browse the rest of the documentation, in particular the [Requirements](https://github.com/yzhernand/VNTRseek/wiki/Requirements) section which details the software needed to build and install VNTRseek.
 
 ### Important
 
